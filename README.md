@@ -1,5 +1,9 @@
 # @webship.co/workspace-github
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-github) · [GitHub](https://github.com/webship/workspace-github) · [Issues](https://github.com/webship/workspace-github/issues) · [Releases](https://github.com/webship/workspace-github/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/github) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 GitHub for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **GITHUB**
 menu on every project whose git remote is on GitHub (open the repository, the open issues and
 pull requests, open one from the current branch, copy the clone URL), the repository chip on the
@@ -34,15 +38,17 @@ analyze-only unless you confirm it by that name. The issue's text can still stee
 **do the work only on issues you trust.** The guards, the sandbox (and its fix on Ubuntu 24.04) and every `tracker:` key
 are in the tracker's README.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-github
+bash core/scripts/plugins.sh --require @webship.co/workspace-github
 bash core/scripts/plugins.sh --activate github --with-needs   # the AI folders its items land in are added first
 bash core/scripts/plugins.sh --install github      # carries the git.github block of settings.yml into plugin.github.settings.yml
 bash core/scripts/plugins.sh --configure github
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require github --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
